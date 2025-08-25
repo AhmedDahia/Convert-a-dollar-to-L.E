@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #fff;
+}
+.result-box {
+  background: linear-gradient(135deg, #e0f7e9, #c8f0d2);
+  color: #155724;              
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: bold;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.4s ease-in-out;
+}
+
+.result-box.error {
+  background: linear-gradient(135deg, #fbeaea, #f7caca);
+  color: #721c24;
+}
+
+.result-box.show {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.result-box.d-none {
+  display: none;
+  opacity: 0;
+  transform: scale(0.9);
+}
